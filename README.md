@@ -112,7 +112,7 @@ This is a demo project. Everything is made automatically and nobody checked it b
 
 The site is not an official record. The municipality's video and minutes are the source, and a warning on every page says so (at the top, or in the footer on the home page). Only public meetings that a municipality published itself are used, and only agenda items marked public get a summary. Only council members, the mayor and the aldermen are named as speakers or in summaries. The transcript is verbatim, so it can hold other names said in the room; names of people who are not on the council and private details are replaced by [naam] or [weggelaten] through the `redact` list in `municipalities.yaml`, as soon as I find them or someone asks.
 
-The privacy page on the site names the controller, the legal basis and how to ask for access or removal. If something on the site should not be there, mail nadirkaangoker@gmail.com or open an issue, and I will fix it or take it down.
+The privacy page on the site names the controller, the legal basis and how to ask for access or removal. If something on the site should not be there, open an issue and I will fix it or take it down.
 
 ## License
 
